@@ -362,7 +362,7 @@
   },
   "source": "A",
   "attrs": {
-    "17276bc106b3": {
+    "17575fa6cd43": {
       "x": {},
       "y": {},
       "fill": {},
@@ -370,7 +370,7 @@
       "text": {},
       "type": "bar"
     },
-    "1727567eabdd": {
+    "17571a445c9": {
       "x": {},
       "y": {},
       "fill": {},
@@ -379,10 +379,10 @@
       "label": {}
     }
   },
-  "cur_data": "17276bc106b3",
+  "cur_data": "17575fa6cd43",
   "visdat": {
-    "17276bc106b3": ["function (y) ", "x"],
-    "1727567eabdd": ["function (y) ", "x"]
+    "17575fa6cd43": ["function (y) ", "x"],
+    "17571a445c9": ["function (y) ", "x"]
   },
   "highlight": {
     "on": "plotly_click",
