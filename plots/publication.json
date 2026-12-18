@@ -272,23 +272,23 @@
   },
   "source": "A",
   "attrs": {
-    "16e33be54970": {
+    "172b75c7265d": {
       "x": {},
       "y": {},
       "fill": {},
       "type": "bar"
     },
-    "16e3724f7767": {
+    "172b874765d": {
       "x": {},
       "y": {},
       "fill": {},
       "label": {}
     }
   },
-  "cur_data": "16e33be54970",
+  "cur_data": "172b75c7265d",
   "visdat": {
-    "16e33be54970": ["function (y) ", "x"],
-    "16e3724f7767": ["function (y) ", "x"]
+    "172b75c7265d": ["function (y) ", "x"],
+    "172b874765d": ["function (y) ", "x"]
   },
   "highlight": {
     "on": "plotly_click",
