@@ -452,14 +452,14 @@
   },
   "source": "A",
   "attrs": {
-    "172b5269a829": {
+    "17094cce47e1": {
       "x": {},
       "y": {},
       "fill": {},
       "text": {},
       "type": "bar"
     },
-    "172b197ec4fd": {
+    "170949b3e451": {
       "x": {},
       "y": {},
       "fill": {},
@@ -468,10 +468,10 @@
       "colour": {}
     }
   },
-  "cur_data": "172b5269a829",
+  "cur_data": "17094cce47e1",
   "visdat": {
-    "172b5269a829": ["function (y) ", "x"],
-    "172b197ec4fd": ["function (y) ", "x"]
+    "17094cce47e1": ["function (y) ", "x"],
+    "170949b3e451": ["function (y) ", "x"]
   },
   "highlight": {
     "on": "plotly_click",
